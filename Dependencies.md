@@ -1,4 +1,4 @@
-# Core Dependencies
+# Core
 
 ### Python
     python python-dev python-mysqldb python-setuptools python-mysql.connector python-pip
