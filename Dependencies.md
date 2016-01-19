@@ -1,3 +1,6 @@
+# OS
+Runs on Ubunut 12 and 14
+
 # Core
 
 ### Python
