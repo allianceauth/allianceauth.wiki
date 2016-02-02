@@ -3,6 +3,7 @@
 The `alliance_auth/settings.py` file is used to pass settings to the django app needed to run.
 
 # Fields to Modify
+
 ### Required
  - [SECRET_KEY](#secret_key)
    - Use [this tool](http://www.miniwebtool.com/django-secret-key-generator/) to generate a key on initial install
@@ -45,6 +46,7 @@ The `alliance_auth/settings.py` file is used to pass settings to the django app 
    - Set the minimum access mask for blue API keys.
  - [BLUE_API_ACCOUNT](#blue_api_account)
    - Set to `True` to require blue API keys be account keys.
+
 ## Services
 ### Member Services
 After installing services, enable specific services for members by setting the following to `True`
@@ -54,6 +56,7 @@ After installing services, enable specific services for members by setting the f
 - [ENABLE_AUTH_IPBOARD](#enable_auth_ipboard)
 - [ENABLE_AUTH_TEAMSPEAK3](#enable_auth_teamspeak3)
 - [ENABLE_AUTH_DISCORD](#enable_auth_discord)
+
 ### Blue Services
 After installing services, enable specific services for blues by setting the following to `True`
 - [ENABLE_BLUE_FORUM](#enable_blue_forum)
@@ -62,11 +65,13 @@ After installing services, enable specific services for blues by setting the fol
 - [ENABLE_BLUE_IPBOARD](#enable_blue_ipboard)
 - [ENABLE_BLUE_TEAMSPEAK3](#enable_blue_teamspeak3)
 - [ENABLE_BLUE_DISCORD](#enable_blue_discord)
+
 ### IPBoard
 If using IPBoard, the following need to be set
  - [IPBOARD_ENDPOINT](#ipboard_endpoint)
  - [IPBOARD_APIKEY](#ipboard_apikey)
  - [IPBOARD_APIMODULE](#ipboard_apimodule)
+
 ### Openfire
 If using Openfire, the following need to be set
  - [JABBER_URL](#jabber_url)
@@ -77,10 +82,12 @@ If using Openfire, the following need to be set
  - [BROADCAST_USER](#broadcast_user)
  - [BROADCAST_USER_PASSWORD](#broadcast_user_password)
  - [BROADCAST_SERVICE_NAME](#broadcast_service_name)
+
 ### Mumble
 If using Mumble, the following need to be set
  - [MUMBLE_URL](#mumble_url)
  - [MUMBLE_SERVER_ID](#mumble_server_id)
+
 ### Teamspeak3
 If using Teamspeak3, the following need to be set
  - [TEAMSPEAK3_SERVER_IP](#teamspeak3_server_ip)
@@ -89,16 +96,19 @@ If using Teamspeak3, the following need to be set
  - [TEAMSPEAK3_SERVERQUERY_PASSWORD](#teamspeak3_serverquery_password)
  - [TEAMSPEAK3_VIRTUAL_SERVER](#teamspeak3_virtual_server)
  - [TEAMSPEAK3_PUBLIC_URL](#teamspeak3_public_url)
+
 ### Discord
 If connecting to a Discord server, set the following
  - [DISCORD_SERVER_ID](#discord_server_id)
  - [DISCORD_USER_EMAIL](#discord_user_email)
  - [DISCORD_USER_PASSWORD](#discord_user_password)
+
 ## Optional
 ### Standings
 To allow access to blues, a corp API key is required to pull standings from. Corp does not need to be owning corp or in owning alliance.
  - [CORP_API_ID](#corp_api_id)
  - [CORP_API_VCODE](#corp_api_vcode)
+
 ### Jacknife
 To view APIs on a different Jacknife install, set [JACK_KNIFE_URL](#jack_knife_url)
 
