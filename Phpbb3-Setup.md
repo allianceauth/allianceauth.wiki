@@ -11,9 +11,11 @@ phpBB is available as a zip from their website. Navigate to the website’s [dow
 In the console, navigate to your user’s home directory: `cd ~`
 
 Now download using wget, replacing the url with the url for the package you just retrieved
+
     wget https://www.phpbb.com/files/release/phpBB-3.1.6.zip
 
 This needs to be unpackaged. Unzip it, replacing the file name with that of the file you just downloaded
+
     unzip phpBB-3.1.6.zip
 
 Now we need to move this to our web directory. Usually `/var/www/forums`.
