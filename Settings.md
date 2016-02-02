@@ -2,8 +2,107 @@
 
 The `alliance_auth/settings.py` file is used to pass settings to the django app needed to run.
 
-# Description of Fields
+# Fields to Modify
+### Required
+ - [SECRET_KEY](#secret_key)
+   - Use [this tool](http://www.miniwebtool.com/django-secret-key-generator/) to generate a key on initial install
+ - [DEBUG](#debug)
+   - If issues are encountered, set this to `True` to view a more detailed error report, otherwise set `False`
+ - [ALLOWED_HOSTS](#allowed_hosts)
+   - Should include localhost `127.0.0.1` and `yourdomain.com`
+ - [DATABASES](#databases)
+   - Fill out the database names and user credentials to manage the databases
+ - [TEMPLATE_DIRS](#tempalte_dirs)
+   - Add the absolute path to the `customization/templates` and `stock/templates` folders
+     - eg `'/home/allianceserver/allianceauth/customization/templates'`
+ - [STATICFILES_DIRS](#staticfiles_dirs)
+   - Add the absolute path to the `customization/static` and `stock/static` folders
+     - eg `'/home/allianceserver/allianceauth/customization/static'`
+ - [STATIC_ROOT](#static_root)
+   - Set to the absolute path to the `static` folder
+     - eg `'/home/allianceserver/allianceauth/static/'`
+ - [IS_CORP](#is_corp)
+   - Set to `True` to run in corp mode, or `False` to run in alliance mode
+ - [DOMAIN](#domain)
+   - Set to the domain name AllianceAuth will be accessible under
+ - [EMAIL_HOST_USER](#email_host_user)
+   - Username to send emails from. If gmail account, the full gmail address.
+ - [EMAIL_HOST_PASSWORD](#email_host_password)
+   - Password for the email user.
+ - [CORP_ID](#corp_id)
+   - If running in corp mode, set to the corp ID of the owning corp.
+ - [CORP_NAME](#corp_name)
+   - If running in corp mode, set to the name of the owning corp.
+ - [ALLIANCE_ID](#alliance_id)
+   - If running in alliance mode, set to the alliance ID of the owning alliance.
+ - [ALLIANCE_NAME](#alliance_name)
+   - If running in alliance mode, set to the name of the owning alliance.
+ - [MEMBER_API_MASK](#member_api_mask)
+   - Set the minimum access mask for member API keys.
+ - [MEMBER_API_ACCOUNT](#member_api_account)
+   - Set to `True` to require member API keys be account keys.
+ - [BLUE_API_MASK](#blue_api_mask)
+   - Set the minimum access mask for blue API keys.
+ - [BLUE_API_ACCOUNT](#blue_api_account)
+   - Set to `True` to require blue API keys be account keys.
+## Services
+### Member Services
+After installing services, enable specific services for members by setting the following to `True`
+- [ENABLE_AUTH_FORUM](#enable_auth_forum)
+- [ENABLE_AUTH_JABBER](#enable_auth_jabber)
+- [ENABLE_AUTH_MUMBLE](#enable_auth_mumble)
+- [ENABLE_AUTH_IPBOARD](#enable_auth_ipboard)
+- [ENABLE_AUTH_TEAMSPEAK3](#enable_auth_teamspeak3)
+- [ENABLE_AUTH_DISCORD](#enable_auth_discord)
+### Blue Services
+After installing services, enable specific services for blues by setting the following to `True`
+- [ENABLE_BLUE_FORUM](#enable_blue_forum)
+- [ENABLE_BLUE_JABBER](#enable_blue_jabber)
+- [ENABLE_BLUE_MUMBLE](#enable_blue_mumble)
+- [ENABLE_BLUE_IPBOARD](#enable_blue_ipboard)
+- [ENABLE_BLUE_TEAMSPEAK3](#enable_blue_teamspeak3)
+- [ENABLE_BLUE_DISCORD](#enable_blue_discord)
+### IPBoard
+If using IPBoard, the following need to be set
+ - [IPBOARD_ENDPOINT](#ipboard_endpoint)
+ - [IPBOARD_APIKEY](#ipboard_apikey)
+ - [IPBOARD_APIMODULE](#ipboard_apimodule)
+### Openfire
+If using Openfire, the following need to be set
+ - [JABBER_URL](#jabber_url)
+ - [JABBER_PORT](#jabber_port)
+ - [JABBER_SERVER](#jabber_server)
+ - [OPENFIRE_ADDRESS](#openfire_address)
+ - [OPENFIRE_SECRET_KEY](#openfire_secret_key)
+ - [BROADCAST_USER](#broadcast_user)
+ - [BROADCAST_USER_PASSWORD](#broadcast_user_password)
+ - [BROADCAST_SERVICE_NAME](#broadcast_service_name)
+### Mumble
+If using Mumble, the following need to be set
+ - [MUMBLE_URL](#mumble_url)
+ - [MUMBLE_SERVER_ID](#mumble_server_id)
+### Teamspeak3
+If using Teamspeak3, the following need to be set
+ - [TEAMSPEAK3_SERVER_IP](#teamspeak3_server_ip)
+ - [TEAMSPEAK3_SERVER_PORT](#teamspeak3_server_port)
+ - [TEAMSPEAK3_SERVERQUERY_USER](#teamspeak3_serverquery_user)
+ - [TEAMSPEAK3_SERVERQUERY_PASSWORD](#teamspeak3_serverquery_password)
+ - [TEAMSPEAK3_VIRTUAL_SERVER](#teamspeak3_virtual_server)
+ - [TEAMSPEAK3_PUBLIC_URL](#teamspeak3_public_url)
+### Discord
+If connecting to a Discord server, set the following
+ - [DISCORD_SERVER_ID](#discord_server_id)
+ - [DISCORD_USER_EMAIL](#discord_user_email)
+ - [DISCORD_USER_PASSWORD](#discord_user_password)
+## Optional
+### Standings
+To allow access to blues, a corp API key is required to pull standings from. Corp does not need to be owning corp or in owning alliance.
+ - [CORP_API_ID](#corp_api_id)
+ - [CORP_API_VCODE](#corp_api_vcode)
+### Jacknife
+To view APIs on a different Jacknife install, set [JACK_KNIFE_URL](#jack_knife_url)
 
+# Description of Fields
 ## Django
 ### BASE_DIR
 Used to generate the filesystem location of the AllianceAuth install
