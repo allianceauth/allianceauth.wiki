@@ -20,4 +20,4 @@ Now we execute the commands in this order:
 
     python manage.py collectstatic
 
-If there are errors, consult the specific post regarding the upgrade.
+Some changes require specific instructions. Refer to their entry in the [changelog](https://github.com/R4stl1n/allianceauth/wiki/Changelog)
