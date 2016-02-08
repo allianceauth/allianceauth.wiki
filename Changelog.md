@@ -1,3 +1,11 @@
+### 245
+Feb 7 2016
+
+ - ability to toggle assigning corp groups
+ - users able to manually trigger api refresh
+
+Two new settings in settings.py - [`MEMBER_CORP_GROUPS`](https://github.com/R4stl1n/allianceauth/wiki/Settings#member_corp_groups) and [`BLUE_CORP_GROUPS`](https://github.com/R4stl1n/allianceauth/wiki/Settings#blue_corp_groups) - be sure to add them.
+
 ### 226
 Jan 31 2016
 
