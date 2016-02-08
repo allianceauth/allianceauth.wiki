@@ -24,9 +24,17 @@ In general, the update process has 4 steps:
 
 To perform each of these steps, you’ll need to be working from the console in the AllianceAuth directory. Usually `cd ~/allianceauth`
 
-Now we execute the commands in this order:
+Start by pulling the code changes:
 
     git pull
+
+Modify settings.py according to the changelog.
+
+For an automated upgrade, run the script:
+
+    bash update.sh
+
+For a manual upgrade, execute the commands in this order:
 
     sudo pip install -r requirements.txt
 
