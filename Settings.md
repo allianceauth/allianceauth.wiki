@@ -188,6 +188,10 @@ Link to forums.
 Name of the group members of the owning corp or alliance are put in.
 ### DEFAULT_BLUE_GROUP
 Name of the group blues of the owning corp or alliance are put in.
+### MEMBER_CORP_GROUPS
+If `True`, add members to groups with their corp name, prefixed with `Corp_`
+### BLUE_CORP_GROUPS
+If `True`, add blues to groups with their corp name, prefixed with `Corp_`
 ## Alliance Service Setup
 ### ENABLE_AUTH_FORUM
 Allow members of the owning corp or alliance to generate accounts on a Phpbb3 install.
