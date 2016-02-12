@@ -1,6 +1,7 @@
 ### 263
 Feb 12 2016
  - revamped `run_corp_update` function which actually works
+ - fixed group syncing in discord and openfire
 
 ### 259
 Feb 11 2016
