@@ -1,3 +1,10 @@
+### 256, 257, 259
+Feb 11 2016
+  - Added ability to edit structure timers
+  - Added ability to edit fleet operations timers
+  - Added ability to edit Signatures
+
+
 ### 245
 Feb 7 2016
 
