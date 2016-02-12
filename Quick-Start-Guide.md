@@ -28,5 +28,5 @@ And now you’re good to go.
 
 To start the background processes to sync groups and check api keys, issue these commands:
 
-    screen -dm bash -c 'python manage.py celeryd --verbosity=2 --loglevel=DEBUG'
+    screen -dm bash -c 'python manage.py celeryd --verbosity=2 --maxtasksperchild=250 --loglevel=DEBUG'
     screen -dm bash -c 'python manage.py celerybeat --verbosity=2 --loglevel=DEBUG'
