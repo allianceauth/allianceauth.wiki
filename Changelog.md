@@ -1,3 +1,7 @@
+### 263
+Feb 12 2016
+ - revamped `run_corp_update` function which actually works
+
 ### 259
 Feb 11 2016
   - Added ability to edit structure timers
