@@ -6,25 +6,17 @@ To grant your account access to all the buttons, navigate to the admin interface
 
 Now your personal account has the same power as the superuser. Go ahead and re-authenticate as yourself in the admin interface by logging out and logging back in.
 
-The big goal of AllianceAuth is the automation of group membership, so we’ll need some groups. In the admin interface, select `Groups`, then at the top-right select `Add Group`. Give it a name and select permissions. A description of permissions can be found in the [readme file](https://github.com/R4stl1n/allianceauth/blob/master/README.md). Repeat for all the groups you see fit, whenever you need a new one.
+The big goal of AllianceAuth is the automation of group membership, so we’ll need some groups. In the admin interface, select `Groups`, then at the top-right select `Add Group`. Give it a name and select permissions. **Do not put any special characters in the group name, not even spaces.** A description of permissions can be found in the [readme file](https://github.com/R4stl1n/allianceauth/blob/master/README.md). Repeat for all the groups you see fit, whenever you need a new one.
 
 I’d recommend customizing the fleet fits page. Copy the template and edit:
 
-    mkdir stock/templates
-
-    mkdir stock/templates/registered
+    mkdir customization/templates/registered
 
     cp stock/templates/registered/fleetfits.html customization/templates/registered/fleetfits.html
 
     nano customization/templates/registered/fleetfits.html
 
 Personally I usually just add a link to the fits section of our forums, but you can add ship DNA links here if you so desire.
-
-Finally change the link in the password reset email to your domain:
-
-    nano stock/templates/registration/password_reset_email.html
-
-And now you’re good to go.
 
 To start the background processes to sync groups and check api keys, issue these commands:
 
