@@ -1,3 +1,10 @@
+### 265
+Feb 13 2016
+ - prototype notification system
+ - logging errors as notifications based on new permission `logging_notifications`
+
+The logging configuration in settings.py has changed. Please update.
+
 ### 263
 Feb 12 2016
  - revamped `run_corp_update` function which actually works
