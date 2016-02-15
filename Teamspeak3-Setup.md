@@ -16,7 +16,7 @@ And now download the server, replacing the link with the link you got earlier.
 
 Now we need to extract the file.
 
-    tax xzf teamspeak3-server_linux-amd64-3.0.11.2.tar.gz
+    tax xvf teamspeak3-server_linux-amd64-3.0.11.2.tar.gz
 
 ### Create User
 Teamspeak needs its own user.
