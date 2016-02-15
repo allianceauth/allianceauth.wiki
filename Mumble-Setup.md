@@ -4,7 +4,7 @@ Mumble is a free voice chat server. While not as flashy as teamspeak, it has all
 # Dependencies
 The mumble server package can be retrieved from a repository we need to add, mumble/release.
 
-    sudo add-apt-repository ppa:mumble/release
+    sudo apt-add-repository ppa:mumble/release
     sudo apt-get update
 
 Now two packages need to be installed:
