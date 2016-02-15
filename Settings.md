@@ -105,7 +105,7 @@ If connecting to a Discord server, set the following
 
 ## Optional
 ### Standings
-To allow access to blues, a corp API key is required to pull standings from. Corp does not need to be owning corp or in owning alliance.
+To allow access to blues, a corp API key is required to pull standings from. Corp does not need to be owning corp or in owning alliance. Required mask is 16 (Communications/ContactList)
  - [CORP_API_ID](#corp_api_id)
  - [CORP_API_VCODE](#corp_api_vcode)
 
