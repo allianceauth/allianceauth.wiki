@@ -26,7 +26,7 @@ Teamspeak needs its own user.
 ### Install Binary
 Now we move the server binary somewhere more accessible and change its ownership to the new user.
 
-    sudo mv teamspeak3-server_linux-amd64 /usr/local/teamspeak
+    sudo mv teamspeak3-server_linux_amd64 /usr/local/teamspeak
 
     sudo chown -R teamspeak:teamspeak /usr/local/teamspeak
 
