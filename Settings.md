@@ -6,7 +6,7 @@ The `alliance_auth/settings.py` file is used to pass settings to the django app 
 
 Certain fields are quite sensitive to leading `http://` and trailing `/` - if you see these present in the default text, be sure to include them in your values.
 
-Every variable value is opened and closed with a single apostrophe `'` - please do not include these in your values or it will break things.
+Every variable value is opened and closed with a single apostrophe `'` - please do not include these in your values or it will break things. If you absolutely must, replace them at the opening and closing of the value with double quotes `"`.
 
 # Fields to Modify
 
