@@ -4,6 +4,7 @@ Feb 18 2016
    - api failed validation during refresh
    - group request accepted/rejected
    - corp application accepted/rejected
+   - services disabled
  - logging notifications include traceback
  - automatically assign alliance groups of the form "Alliance_NAME"
  - parallel corp model updates via celery broker for performance improvements
