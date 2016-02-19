@@ -9,6 +9,7 @@ Certain fields are quite sensitive to leading `http://` and trailing `/` - if yo
 Every variable value is opened and closed with a single apostrophe `'` - please do not include these in your values or it will break things. If you absolutely must, replace them at the opening and closing of the value with double quotes `"`.
 
 Certain variables are booleans, and come in a form that looks like this:
+
     MEMBER_CORP_GROUPS = 'True' == os.environ.get('AA_MEMBER_CORP_GROUPS', 'True')
 
 They're handled as strings because when settings are exported from shell commands (eg `export AA_MEMBER_CORP_GROUPS False`) they're interpreted as strings, so a string comparison is done.
