@@ -203,8 +203,12 @@ Name of the group members of the owning corp or alliance are put in.
 Name of the group blues of the owning corp or alliance are put in.
 ### MEMBER_CORP_GROUPS
 If `True`, add members to groups with their corp name, prefixed with `Corp_`
+### MEMBER_ALLIANCE_GROUPS
+If `True`, add members to groups with their alliance name, prefixed with `Alliance_`
 ### BLUE_CORP_GROUPS
 If `True`, add blues to groups with their corp name, prefixed with `Corp_`
+### BLUE_ALLIANCE_GROUPS
+If `True`, add blues to groups with their alliance name, prefixed with `Alliance_`
 ## Alliance Service Setup
 ### ENABLE_AUTH_FORUM
 Allow members of the owning corp or alliance to generate accounts on a Phpbb3 install.
