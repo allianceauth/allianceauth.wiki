@@ -126,6 +126,13 @@ To allow access to blues, a corp API key is required to pull standings from. Cor
 ### Jacknife
 To view APIs on a different Jacknife install, set [JACK_KNIFE_URL](#jack_knife_url)
 
+### Auto Groups
+Groups can be automatically assigned based on a user's corp or alliance. Set the following to `True` to enable this feature.
+ - [MEMBER_CORP_GROUPS](https://github.com/R4stl1n/allianceauth/wiki/Settings#member_corp_groups)
+ - [MEMBER_ALLIANCE_GROUPS](https://github.com/R4stl1n/allianceauth/wiki/Settings#member_alliance_groups)
+ - [BLUE_CORP_GROUPS](https://github.com/R4stl1n/allianceauth/wiki/Settings#blue_corp_groups)
+ - [BLUE_ALLIANCE_GROUPS](https://github.com/R4stl1n/allianceauth/wiki/Settings#blue_alliance_groups)
+
 # Description of Fields
 ## Django
 ### BASE_DIR
