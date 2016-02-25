@@ -1,3 +1,12 @@
+###289
+Feb 25 2016
+Changed the start time format on the fleet operations board to use the 24 hour format
+Fixed an issue when updating the fleet operations timers the date time picker would not work.
+
+###286
+Feb 23 2016
+Added ability to remove notifications
+
 ### 278
 Feb 18 2016
  - notifications for events:
