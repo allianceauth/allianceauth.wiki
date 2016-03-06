@@ -65,3 +65,5 @@ Test the server by starting it manually.
     python manage.py runserver 0.0.0.0:8000
 
 If you see an error, stop, read it, and resolve it. If the server comes up and you can access it at `yourip:8000`, you're golden. It's ok to stop the server if you're going to be installing apache.
+
+Once installed, follow the [Quick Start Guide](https://github.com/R4stl1n/allianceauth/wiki/Quick-Start-Guide)
