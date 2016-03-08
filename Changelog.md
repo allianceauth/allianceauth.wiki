@@ -1,7 +1,7 @@
 ###304
 Mar 8 2016
  - Repurposed Signature Tracker for Wormhole Use. Combat sites are a ever changing thing therefore removed.
- - Increased run_databaseUpdate time to 10 minutes to adress stability problems for larger alliances.
+ - Increased run_databaseUpdate time to 10 minutes to address stability problems for larger alliances.
 
 ###296
 Feb 27 2016
