@@ -18,6 +18,8 @@ I’d recommend customizing the fleet fits page. Copy the template and edit:
 
 Personally I usually just add a link to the fits section of our forums, but you can add ship DNA links here if you so desire.
 
+### Background Processes
+
 To start the background processes to sync groups and check api keys, issue these commands:
 
     screen -dm bash -c 'python manage.py celeryd --verbosity=2 --maxtasksperchild=250 --loglevel=DEBUG'
