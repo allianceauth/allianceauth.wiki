@@ -37,6 +37,8 @@ The following permissions have an effect on the website above and beyond their u
 |hrapplications.view_apis|None|Can view applicant API keys, and audit in Jacknife|
 |hrapplications.add_applicationcomment|Can create model|Can comment on applications|
 
+Best practice is to bundle the `auth.human_resources` permission alongside the `hrapplications.approve_application` and `hrapplications.reject_application` permissions, as in isolation these don't make much sense.
+
 # Models
 
 ### ApplicationQuestion
@@ -67,4 +69,4 @@ Ensure there are ApplicationForm models in the admin site. Ensure the user does 
 
 ### Reviewer unable to complete application
 
-Reviewers require a permission for each of the three possible outcomes of an application, Approve Reject or Delete. Any user with the human resources permission can mark an application as in-progress, but if they lack these permissions then the application will get stuck. Either grant the user the required permissions or change the assigned reviewer in the admin site. Best practice is to bundle the `auth.human_resources` permission alongside the `hrapplications.approve_application` and `hrapplications.reject_application` permission, as in isolation these don't serve much purpose.
+Reviewers require a permission for each of the three possible outcomes of an application, Approve Reject or Delete. Any user with the human resources permission can mark an application as in-progress, but if they lack these permissions then the application will get stuck. Either grant the user the required permissions or change the assigned reviewer in the admin site. Best practice is to bundle the `auth.human_resources` permission alongside the `hrapplications.approve_application` and `hrapplications.reject_application` permissions, as in isolation these don't serve much purpose.
