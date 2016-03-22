@@ -1,3 +1,8 @@
+###314
+Mar 22 2016
+ - Revamp of the Human Resources Application and Management System
+ - Moved Error Handling for the API Keys to the API Calls
+
 ###304
 Mar 8 2016
  - Repurposed Signature Tracker for Wormhole Use. Combat sites are a ever changing thing therefore removed.
