@@ -2,7 +2,7 @@
 
 ### Creating Forms
 
-The most common task is creating ApplicationForm models for corps. Only when such models exist will a corp be listed as a choice for applicants.
+The most common task is creating ApplicationForm models for corps. Only when such models exist will a corp be listed as a choice for applicants. This occurs in the django admin site, so only staff have access.
 
 The first step is to create questions. This is achieved be creating ApplicationQuestion models, one for each question. Titles are not unique.
 
