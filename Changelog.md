@@ -1,7 +1,10 @@
 ###314
 Mar 22 2016
  - Revamp of the Human Resources Application and Management System
+   - see the wiki for how to use the new system
  - Moved Error Handling for the API Keys to the API Calls
+ - Removed the infamous database update task
+   - implemented a receiver to update service groups as they change
 
 ###304
 Mar 8 2016
