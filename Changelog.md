@@ -1,10 +1,25 @@
 ###314
 Mar 22 2016
  - Revamp of the Human Resources Application and Management System
-   - see the wiki for how to use the new system
- - Moved Error Handling for the API Keys to the API Calls
+   - see the [wiki page](https://github.com/R4stl1n/allianceauth/wiki/HRApplications) for how to use the new system
+   - a completely untested conversion script exists. If you want to view your old models, contact Adarnof to try it out
+ - Moved Error Handling for the API Keys to the API Calls to better handle API server outages
  - Removed the infamous database update task
    - implemented a receiver to update service groups as they change
+
+Mumble now uses an ICE authenticator. This requires an additional dependency. Please install `libbz2-dev` prior to running the update script:
+
+    sudo apt-get install libbz2-dev
+
+Now run the update script.
+
+Old Mumble accounts are incompatible. Users will need to recreate them (sorry). To clear the old ones out:
+
+    python manage.py shell
+    from services.tasks import disable_mumble
+    disable_mumble()
+
+And finally, to set up the authenticator, follow the [Mumble setup guide.](https://github.com/R4stl1n/allianceauth/wiki/Mumble-Setup)
 
 ###304
 Mar 8 2016
