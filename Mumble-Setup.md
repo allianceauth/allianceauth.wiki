@@ -49,6 +49,10 @@ That’s it! Your server is ready to be connected to at yourdomain.com:64738
 
 The ICE authenticator lives in `allianceauth/thirdparty/Mumble/`, cd to this directory.
 
+Make a copy of the default config:
+
+    cp authenticator.ini.example authenticator.ini
+
 Edit `authenticator.ini` and change these values:
 
  - `[database]`
