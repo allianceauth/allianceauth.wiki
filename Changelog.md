@@ -19,7 +19,9 @@ Old Mumble accounts are incompatible. Users will need to recreate them (sorry). 
     from services.tasks import disable_mumble
     disable_mumble()
 
-And finally, to set up the authenticator, follow the [Mumble setup guide.](https://github.com/R4stl1n/allianceauth/wiki/Mumble-Setup)
+To set up the authenticator, follow the [Mumble setup guide.](https://github.com/R4stl1n/allianceauth/wiki/Mumble-Setup)
+
+Optional: you can delete the entire mumble database block in settings.py
 
 ###304
 Mar 8 2016
