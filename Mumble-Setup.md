@@ -11,7 +11,7 @@ Now two packages need to be installed:
 
     sudo apt-get install python-software-properties mumble-server
 
-# Configuration
+# Configuring Mumble
 Mumble ships with a configuration file that needs customization. By default it’s located at /etc/mumble-server.ini. Open it with your favourite text editor:
 
     sudo nano /etc/mumble-server.ini
