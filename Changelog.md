@@ -7,6 +7,8 @@ Mar 22 2016
  - Removed the infamous database update task
    - implemented a receiver to update service groups as they change
 
+To remove the database update task from the scheduler, navigate to your django admin site, and delete the run_databaseUpdate model from the periodic tasks. Restart celery.
+
 Mumble now uses an ICE authenticator. This requires an additional dependency. Please install `libbz2-dev` prior to running the update script:
 
     sudo apt-get install libbz2-dev
