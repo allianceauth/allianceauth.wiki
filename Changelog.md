@@ -1,3 +1,9 @@
+###321
+Mar 23 2016
+ - Added Ship types and kill board data to the SRP management.
+   - These are automatically pulled from zKillboard.
+   - zKillboard is the only killboard links that the SRP Manager Accepts Now.
+
 ###314
 Mar 22 2016
  - Revamp of the Human Resources Application and Management System
