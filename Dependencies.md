@@ -13,7 +13,7 @@ Runs on Ubunut 12 and 14
     mysql-server mysql-client libmysqlclient-dev
 
 ### Utilities
-    screen unzip git rabbitmq-server curl
+    screen unzip git rabbitmq-server curl libssl-dev libbz2-dev
 
 # Optional
 ### JDK - for hosting Openfire
