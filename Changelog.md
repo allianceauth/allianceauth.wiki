@@ -1,3 +1,10 @@
+###328
+Mar 24 2016
+ - Added Enhancements to the SRP Management
+   - Users can now enable and disable srp links.
+   - The Approve and Reject buttons will show up depending on the srp status.
+   - Fixed an issue where SRP Requests were not getting the proper status assigned. 
+
 ###321
 Mar 23 2016
  - Added Ship types and kill board data to the SRP management.
