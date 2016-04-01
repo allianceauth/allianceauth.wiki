@@ -20,7 +20,7 @@ This needs to be unpackaged. Unzip it, replacing the file name with that of the 
 
 Now we need to move this to our web directory. Usually `/var/www/forums`.
 
-    sudo mv phpbb /var/www/forums
+    sudo mv phpBB3 /var/www/forums
 
 The web server needs read/write permission to this folder
 
