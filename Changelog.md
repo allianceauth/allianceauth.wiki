@@ -1,7 +1,7 @@
 ###340
 Mar 31 2016
  - Added Support for IP Board 4 / IP Suite 4
-   - Update settings.py accordingly
+   - You must update settings.py accordingly if updating form a previous version.
    - only allows for the member group to sync. Additional groups must be manually added
  - Fixed a bug with corporation stats not showing correct users and numbers
 
