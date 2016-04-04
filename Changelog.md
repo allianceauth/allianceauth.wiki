@@ -1,3 +1,8 @@
+###360
+Apr 4 2016
+ - Added a countdown / local time to the fleet operations timers
+ - Fixed the corporation structure timers so the countdown shows up correctly
+
 ###340
 Mar 31 2016
  - Added Support for IP Board 4 / IP Suite 4
