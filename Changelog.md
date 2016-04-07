@@ -1,3 +1,8 @@
+###365
+Apr 6 2016
+ - Added SMF2 Forums integration
+   - Requires a settings.py file update for existing installs
+
 ###360
 Apr 4 2016
  - Added a countdown / local time to the fleet operations timers
