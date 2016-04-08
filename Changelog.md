@@ -1,3 +1,8 @@
+###369
+Apr 7 2016
+ - Added Evernus Alliance Market Integration
+   - Requires libffi-devel (centos) or libffi-dev (ubuntu) and pip install bcrypt
+
 ###365
 Apr 6 2016
  - Added SMF2 Forums integration
