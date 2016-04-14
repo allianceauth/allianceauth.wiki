@@ -87,6 +87,10 @@ Edit your apache config. Add the following:
         AllowOverride all
     </Directory>
 
+Restart apache
+
+    sudo service apache2 reload
+
 Add a user account through auth, then make it a superuser:
 
     php app/console fos:user:promote your_username --super
