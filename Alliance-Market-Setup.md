@@ -84,6 +84,10 @@ Edit your apache config. Add the following:
         AllowOverride all
     </Directory>
 
+Enable rewriting
+
+    sudo a2enmod rewrite
+
 Restart apache
 
     sudo service apache2 reload
