@@ -55,7 +55,7 @@ Install composer [as per these instructions.](https://getcomposer.org/download/)
 
 Update dependencies.
 
-    sudo php composer.phar update --no-dev --optimize-autoloader
+    sudo php composer.phar update --optimize-autoloader
 
 Prepare the cache:
 
