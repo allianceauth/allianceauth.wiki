@@ -61,27 +61,24 @@ Prepare the cache:
 
     sudo php app/console cache:clear --env=prod --no-debug
 
-Once again, set cache permissions:
-
-    sudo chown -R www-data:www-data app/
 
 Dump assets:
 
-    php app/console assetic:dump --env=prod --no-debug
+    sudo php app/console assetic:dump --env=prod --no-debug
 
 Install SDE:
 
-    php app/console evernus:update:sde
+    sudo php app/console evernus:update:sde
 
 Create DB entries
 
-    php app/console doctrine:schema:update --force
+    sudo php app/console doctrine:schema:update --force
 
 Edit your apache config. Add the following:
 
-    Alias /market/ /var/www/evernus-alliance-market/
+    Alias /market/ /var/www/evernus-alliance-market/web/
 
-    <Directory "/var/www/evernus-alliance-market">
+    <Directory "/var/www/evernus-alliance-market/web/">
         DirectoryIndex app.php
         Require all granted
         AllowOverride all
@@ -91,6 +88,10 @@ Restart apache
 
     sudo service apache2 reload
 
+Once again, set cache permissions:
+
+    sudo chown -R www-data:www-data app/
+
 Add a user account through auth, then make it a superuser:
 
-    php app/console fos:user:promote your_username --super
+    sudo php app/console fos:user:promote your_username --super
