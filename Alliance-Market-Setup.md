@@ -76,7 +76,7 @@ Create DB entries
 
 Edit your apache config. Add the following:
 
-    Alias /market/ /var/www/evernus-alliance-market/web/
+    Alias /market /var/www/evernus-alliance-market/web/
 
     <Directory "/var/www/evernus-alliance-market/web/">
         DirectoryIndex app.php
