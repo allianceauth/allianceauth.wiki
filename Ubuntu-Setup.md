@@ -1,4 +1,5 @@
 It’s recommended to update all packages before proceeding.
+
     sudo apt-get update
     sudo apt-get upgrade
     sudo reboot
