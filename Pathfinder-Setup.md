@@ -14,11 +14,11 @@ It is absolutely necessary to add the folders  /logs  and  /tmp/cache  on the se
 
 if the  ./temp/cache doesn't exist create it
 
-    sudo mkdir /yourpathtopathfinder/temp/cache
+    sudo mkdir /yourpathtopathfinder/tmp/cache
 
 now set its permissions
 
-    sudo chmod -R 766 /yourpathtopathfinder/temp/cache
+    sudo chmod -R 766 /yourpathtopathfinder/tmp/cache
 
 
 ### Server settings
@@ -37,7 +37,7 @@ Use this configuration file
 
 ### Configuration (*.ini) files 
 
-Find these files in `pathfinder/app/config`
+Find these files in `pathfinder/app/`
 
     config.ini Framework config (DO NOT CHANGE) 
     environment.ini Database/SMTP config (please update!) 
