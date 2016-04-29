@@ -66,13 +66,14 @@ Dump assets:
 
     sudo php app/console assetic:dump --env=prod --no-debug
 
-Install SDE:
-
-    sudo php app/console evernus:update:sde
 
 Create DB entries
 
     sudo php app/console doctrine:schema:update --force
+
+Install SDE:
+
+    sudo php app/console evernus:update:sde
 
 Edit your apache config. Add the following:
 
