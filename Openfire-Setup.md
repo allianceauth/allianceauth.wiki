@@ -2,7 +2,7 @@
 Openfire is a java-based xmpp server (jabber).
 
 # Dependencies
-One additional package is required - [openjdk](https://github.com/R4stl1n/allianceauth/wiki/Dependencies#jdk---for-hosting-openfire)
+One additional package is required - [openjdk8](http://askubuntu.com/questions/464755/how-to-install-openjdk-8-on-14-04-lts)
 
 # Setup
 ### Download Installer
