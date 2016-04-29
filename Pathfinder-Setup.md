@@ -63,7 +63,7 @@ Here are some config options of note:
       SMTP_*  These are used to send out emails, you will need an SMTP server login to make this work. (not required)
 
 ### Database Setup goto pathfinder.yourdomain.com/setup and see below
-    [Database setup](https://github.com/exodus4d/pathfinder/wiki/Database)
+**[Database setup](https://github.com/exodus4d/pathfinder/wiki/Database)**
 
 ### [Cron Jobs](https://github.com/exodus4d/pathfinder/wiki/Cronjob)
 
