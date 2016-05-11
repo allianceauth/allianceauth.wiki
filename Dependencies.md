@@ -15,9 +15,5 @@ Runs on Ubunut 12 and 14
 ### Utilities
     screen unzip git rabbitmq-server curl libssl-dev libbz2-dev libffi-dev
 
-# Optional
-### JDK - for hosting Openfire
-    openjdk-7-jdk
-
 ### Apache - for displaying web content
     apache2 libapache2-mod-php5 libapache2-mod-wsgi
