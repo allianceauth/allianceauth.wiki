@@ -1,6 +1,6 @@
 Alliance Market needs a database. Create one in mysql. Default name is `alliance_market`:
 
-    mysql -u root -ppassword
+    mysql -u root -p
     create database alliance_market;
     exit;
 
