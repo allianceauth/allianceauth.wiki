@@ -1,3 +1,9 @@
+##468
+June 12
+ - XenForo integration added
+ - Discord integration updated to use OAuth and official API
+ - FleetUp fixes for empty responses
+
 ###441
 May 27
  - Added option to require new API keys
