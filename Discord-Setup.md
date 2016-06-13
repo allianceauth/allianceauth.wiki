@@ -3,6 +3,8 @@ Discord is a web-based instant messaging client with voice. Kind of like teamspe
 
 # Setup
 ### Creating a Server
+If you already have a Discord server, skip the creation step, but be sure to retrieve the server ID and enter it in settings.py
+
 Navigate to the [Discord site](https://discordapp.com/) and register an account, or log in if you have one already.
 
 On the left side of the screen you’ll see a circle with a plus sign. This is the button to create a new server. Go ahead and do that, naming it something obvious.
