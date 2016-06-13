@@ -2,7 +2,7 @@
 
 Start here:
  - read the [documentation](https://github.com/R4stl1n/allianceauth/wiki)
- - check the [issues](https://github.com/R4stl1n/allianceauth/issues) - especially closed ones
+ - check the [issues](https://github.com/R4stl1n/allianceauth/issues?utf8=%E2%9C%93&q=is%3Aissue) - especially closed ones
  - check the [forums](https://forums.eveonline.com/default.aspx?g=posts&t=383030)
 
 No answer?
