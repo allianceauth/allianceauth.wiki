@@ -12,6 +12,10 @@ For other distros, adapt the procedure and find distro-specific alternatives for
 
 See the [Quick Start Guide](https://github.com/R4stl1n/allianceauth/wiki/Quick-Start-Guide)
 
+# Troubleshooting
+
+Read the [list of common problems.](https://github.com/R4stl1n/allianceauth/wiki/Troubleshooting)
+
 # Upgrading
 
 As AllianceAuth is developed, new features are added while old bugs are repaired. It’s good practice to keep your instance of AllianceAuth up to date.
