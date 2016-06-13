@@ -44,3 +44,5 @@ Press control+C once.
 Press control+C once.
 
 Now start celery again with [these commands.](https://github.com/R4stl1n/allianceauth/wiki/Quick-Start-Guide#background-processes)
+
+While debugging, it is useful to see if tasks are being executed. The easiest tool is [flower](http://flower.readthedocs.io/). Install it with this: `sudo pip install flower`, then start it with this: `celery flower --broker=amqp://guest:guest@localhost:5672//`. To view the status, navigate to your server IP, port 5555.
