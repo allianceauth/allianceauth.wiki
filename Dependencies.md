@@ -1,5 +1,5 @@
 # OS
-Runs on Ubunut 12 and 14
+Runs on Ubunut 12, 14 and 15
 
 # Core
 
