@@ -47,7 +47,7 @@ Python package dependencies can be installed from the requirements file:
 
     sudo pip install -r requirements.txt
 
-The settings file needs configuring. See this lengthy guide for specifics.
+The settings file needs configuring. See [this lengthy guide](https://github.com/R4stl1n/allianceauth/wiki/Settings) for specifics.
 
 Django needs to install models to the database before it can start.
 
