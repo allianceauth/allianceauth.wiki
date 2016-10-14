@@ -3,7 +3,7 @@ It’s recommended to update all packages before proceeding.
     `sudo yum upgrade`
    `sudo reboot`
 
-Now install all dependencies. For this guide you'll need the optional JDK and Apache sections as well.
+Now install all [dependencies](https://github.com/R4stl1n/allianceauth/wiki/Dependencies#centos-7). For this guide you'll need the optional [JDK](https://github.com/R4stl1n/allianceauth/wiki/Dependencies#java---for-hosting-jabber-server-1) and [Apache](https://github.com/R4stl1n/allianceauth/wiki/Dependencies#apache---for-displaying-web-content-1) sections as well.
 
     sudo yum install xxxxxxx
 replacing the x's with the list of packages.
