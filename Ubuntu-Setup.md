@@ -4,7 +4,7 @@ It’s recommended to update all packages before proceeding.
     sudo apt-get upgrade
     sudo reboot
 
-Now install all dependencies. For this guide you'll need the optional JDK and Apache sections as well.
+Now install all [dependencies](https://github.com/R4stl1n/allianceauth/wiki/Dependencies#ubuntu). For this guide you'll need the optional [Apache section](https://github.com/R4stl1n/allianceauth/wiki/Dependencies#apache---for-displaying-web-content) as well.
 
     sudo apt-get install xxxxxxx
 replacing the xs with the list of packages.
@@ -33,7 +33,6 @@ Now we need to make the requisite databases.
     create database alliance_forum;
     create database alliance_jabber;
     create database alliance_mumble;
-    create database alliance_killboard;
 
 Ensure you are in the allianceserver home directory by issuing `cd`
 
