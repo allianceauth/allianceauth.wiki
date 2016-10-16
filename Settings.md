@@ -14,7 +14,7 @@ Certain variables are booleans, and come in a form that looks like this:
 
 They're handled as strings because when settings are exported from shell commands (eg `export AA_MEMBER_CORP_GROUPS False`) they're interpreted as strings, so a string comparison is done.
 
-When changing these booleans, edit the setting within the brackets (eg `('AA_MEMBER_CORP_GROUPS', 'True')` vs `('AA_MEMBER_CORP_GROUPS', 'False')`) and not the `True` earlier in the statement. Otherwise this can behave backwards -  `False` could be interpreted as `True`.
+When changing these booleans, edit the setting within the brackets (eg `('AA_MEMBER_CORP_GROUPS', 'True')` vs `('AA_MEMBER_CORP_GROUPS', 'False')`) and not the `True` earlier in the statement. Otherwise these will have unexpected behaviours.
 
 # Fields to Modify
 
@@ -26,7 +26,7 @@ When changing these booleans, edit the setting within the brackets (eg `('AA_MEM
  - [ALLOWED_HOSTS](#allowed_hosts)
    - Should include localhost `127.0.0.1` and `yourdomain.com`
  - [DATABASES](#databases)
-   - Fill out the database names and user credentials to manage the databases
+   - Fill out the database name and user credentials to manage the auth database.
  - [IS_CORP](#is_corp)
    - Set to `True` to run in corp mode, or `False` to run in alliance mode
  - [DOMAIN](#domain)
@@ -61,6 +61,11 @@ After installing services, enable specific services for members by setting the f
 - [ENABLE_AUTH_IPBOARD](#enable_auth_ipboard)
 - [ENABLE_AUTH_TEAMSPEAK3](#enable_auth_teamspeak3)
 - [ENABLE_AUTH_DISCORD](#enable_auth_discord)
+- [ENABLE_AUTH_DISCOURSE](#enable_auth_discourse)
+- [ENABLE_AUTH_IPS4](#enable_auth_ips4)
+- [ENABLE_AUTH_SMF](#enable_auth_smf)
+- [ENABLE_AUTH_MARKET](#enable_auth_market)
+- [ENABLE_AUTH_XENFORO](#enable_auth_xenforo)
 
 ### Blue Services
 After installing services, enable specific services for blues by setting the following to `True`
@@ -70,12 +75,22 @@ After installing services, enable specific services for blues by setting the fol
 - [ENABLE_BLUE_IPBOARD](#enable_blue_ipboard)
 - [ENABLE_BLUE_TEAMSPEAK3](#enable_blue_teamspeak3)
 - [ENABLE_BLUE_DISCORD](#enable_blue_discord)
+- [ENABLE_BLUE_DISCOURSE](#enable_blue_discourse)
+- [ENABLE_BLUE_IPS4](#enable_blue_ips4)
+- [ENABLE_BLUE_SMF](#enable_blue_smf)
+- [ENABLE_BLUE_MARKET](#enable_blue_market)
+- [ENABLE_BLUE_XENFORO](#enable_blue_xenforo)
 
 ### IPBoard
 If using IPBoard, the following need to be set
  - [IPBOARD_ENDPOINT](#ipboard_endpoint)
  - [IPBOARD_APIKEY](#ipboard_apikey)
  - [IPBOARD_APIMODULE](#ipboard_apimodule)
+
+### XenForo
+If using XenForo, the following need to be set
+ - [XENFORO_ENDPOINT](#xenforo_endpoint)
+ - [XENFORO_APIKEY](#xenforo_apikey)
 
 ### Openfire
 If using Openfire, the following need to be set
@@ -91,7 +106,9 @@ If using Openfire, the following need to be set
 ### Mumble
 If using Mumble, the following need to be set
  - [MUMBLE_URL](#mumble_url)
- - [MUMBLE_SERVER_ID](#mumble_server_id)
+
+### PHPBB3
+If using phpBB3, the database needs to be defined.
 
 ### Teamspeak3
 If using Teamspeak3, the following need to be set
@@ -107,6 +124,22 @@ If connecting to a Discord server, set the following
  - [DISCORD_SERVER_ID](#discord_server_id)
  - [DISCORD_USER_EMAIL](#discord_user_email)
  - [DISCORD_USER_PASSWORD](#discord_user_password)
+
+### Discourse
+If connecting to Discourse, set the following
+ - [DISCOURSE_URL](#discourse_url)
+ - [DISCOURSE_API_USERNAME](#discourse_api_username)
+ - [DISCOURSE_API_KEY](#discourse_api_key)
+
+### IPSuite4
+If using IPSuite4 (aka IPBoard4) the following are required:
+ - [IPS4_URL](#ips4_url)
+ - the database needs to be defined
+
+### SMF
+If using SMF the following are required:
+ - [SMF_URL](#smf_url)
+ - the database needs to be defined
 
 ## Optional
 ### Standings
@@ -124,54 +157,33 @@ Groups can be automatically assigned based on a user's corp or alliance. Set the
  - [BLUE_CORP_GROUPS](https://github.com/R4stl1n/allianceauth/wiki/Settings#blue_corp_groups)
  - [BLUE_ALLIANCE_GROUPS](https://github.com/R4stl1n/allianceauth/wiki/Settings#blue_alliance_groups)
 
+### Fleet-Up
+Fittings and operations can be imported from Fleet-Up. Define the following to do so.
+ - [FLEETUP_APP_KEY](#fleetup_app_key)
+ - [FLEETUP_USER_ID](#fleetup_user_id)
+ - [FLEETUP_API_ID](#fleetup_api_id)
+ - [FLEETUP_GROUP_ID](#fleetup_group_id)
+
 # Description of Fields
 ## Django
-### BASE_DIR
-Used to generate the filesystem location of the AllianceAuth install
 ### SECRET_KEY
-A random string used in cryptographic functions, such as password hashing. This should not be changed once AllianceAuth is installed or user accounts will be inaccessible.
-###DEBUG
-Replaces the generic `SERVER ERROR (500)` page when an error is encountered with a page containing a traceback and variables. May expose sensitive information so not recommended to be `True` in production.
-### TEMPLATE_DEBUG
-Similar to `DEBUG`, renders a traceback page if an error is encountered while rendering a template.
+A random string used in cryptographic functions, such as password hashing. Changing after installation will render all sessions and password reset tokens invalid.
+### DEBUG
+Replaces the generic `SERVER ERROR (500)` page when an error is encountered with a page containing a traceback and variables. May expose sensitive information so not recommended for production.
 ### ALLOWED_HOSTS
-A list of addresses used to validate headers: AllianceAuth will block connection coming from any other address unless `DEBUG`is `True`
-### BROKER_URL
-Address of the task broker - for a normal install, this is a RabbitMQ service
-### CELERYBEAT_SCHEDULER
-Python module responsible for storing future tasks.
-### INSTALLED_APPS
-A list of all apps the Django core should manage. Roughly corresponds to each subfolder in the AllianceAuth install folder.
-### MIDDLEWARE_CLASSES
-A list of middlewares.
-### ROOT_URLCONF
-The first url configuration loaded, from which app-specific url configurations may be loaded.
-### WSGI_APPLICATION
-Location of the WSGI application for serving web requests.
+A list of addresses used to validate headers: AllianceAuth will block connection coming from any other address unless `DEBUG` is `True`. This should be a list of URLs and IPs to allow. For instance, include 'mydomain.com', 'www.mydomain.com', and the server's IP address to ensure connections will be accepted.
 ### DATABASES
-List of databases available. Contains the Django database, one for phpbb3, and one for mumble.
-### TEMPLATE_CONTEXT_PROCESSORS
-List of context processors which pass variables to templates during rendering.
-### TEMPLATE_DIRS
-List of folders from which templates will be loaded, starting at the top of the list.
-### STATICFILES_DIRS
-List of folders from which static files will be loaded, starting at the top of the list.
+List of databases available. Contains the Django database, and may include service ones if enabled. Service databases are defined in their individual sections and appended as needed automatically.
 ### LANGUAGE_CODE
 Friendly name of the local language.
 ### TIME_ZONE
 Friendly name of the local timezone.
-### USE_I18N
-Localization.
-### USE_L10N
-Localization.
-### USE_TZ
-Localization.
 ### STATIC_URL
 Absolute URL to serve static files from.
 ### STATIC_ROOT
 Root folder to store static files in.
-### EVEWHO_CACHE_DIR
-Directory for storing the sqlite cache database for `requests_cache` in the EveWho manager.
+### SUPERUSER_STATE_BYPASS
+Overrides superuser account states to always return True on membership tests. If issues are encountered, or you want to test access to certain portions of the site, set to False to disable.
 ## ALLIANCE / CORP TOGGLE
 ### IS_CORP
 Used to determine the criteria used for member and blue validation, either requiring membership in the corp or alliance specified later, and being a standing of the corp or alliance specified later.
@@ -194,7 +206,15 @@ Link to a killboard.
 ### EXTERNAL_MEDIA_URL
 Link to another media site, eg YouTube channel.
 ### FORUM_URL
-Link to forums.
+Link to forums. Also used as the phpbb3 URL if enabled.
+## SSO Settings
+If defined below, a `LOG IN WITH EVE ONLINE` button will be present on the login page. This allows registered users to log in as their characters instead of username/password.
+### EVE_SSO_CLIENT_ID
+The application cliend ID generated from the [developers site.](https://developers.eveonline.com)
+### EVE_SSO_CLIENT_SECRET
+The application secret key generated from the [developers site.](https://developers.eveonline.com)
+### EVE_SSO_CALLBACK_URL
+The callback URL for authentication handshake. Should be `https://mydomain.com/sso/callback`.
 ## Default Group Settings
 ### DEFAULT_AUTH_GROUP
 Name of the group members of the owning corp or alliance are put in.
@@ -220,8 +240,20 @@ Allow members of the owning corp or alliance to generate accounts on an IPBoard 
 ### ENABLE_AUTH_TEAMSPEAK3
 Allow members of the owning corp or alliance to generate accounts on a Teamspeak3 install.
 ### ENABLE_AUTH_DISCORD
-Allow members of the owning corp or alliance to generate accounts on a Discord server.
+Allow members of the owning corp or alliance to link accounts to a Discord server.
+### ENABLE_AUTH_DISCOURSE
+Allow members of the owning corp or alliance to generate accounts on a Discourse install
+### ENABLE_AUTH_IPS4
+Allow members of the owning corp or alliance to generate accounts on a IPSuite4 install.
+### ENABLE_AUTH_SMF
+Allow members of the owning corp or alliance to generate accounts on a SMF install.
+### ENABLE_AUTH_MARKET
+Allow members of the owning corp or alliance to generate accounts on an alliance market install.
+### ENABLE_AUTH_XENFORO
+Allow members of the owning corp or alliance to generate accounts on a XenForo install.
 ## Blue Service Setup
+### BLUE_STANDING
+The lowest standings to consider blue. Default is 5.0
 ### ENABLE_BLUE_FORUM
 Allow blues of the owning corp or alliance to generate accounts on a Phpbb3 install.
 ### ENABLE_BLUE_JABBER
@@ -233,7 +265,17 @@ Allow blues of the owning corp or alliance to generate accounts on an IPBoard in
 ### ENABLE_BLUE_TEAMSPEAK3
 Allow blues of the owning corp or alliance to generate accounts on a Teamspeak3 install.
 ### ENABLE_BLUE_DISCORD
-Allow blues of the owning corp or alliance to generate accounts on a Discord server.
+Allow blues of the owning corp or alliance to link accounts to a Discord server.
+### ENABLE_BLUE_DISCOURSE
+Allow blues of the owning corp or alliance to generate accounts on a Discourse install.
+### ENABLE_BLUE_IPS4
+Allow blues of the owning corp or alliance to generate accounts on an IPSuite4 install.
+### ENABLE_BLUE_SMF
+Allow blues of the owning corp or alliance to generate accounts on a SMF install.
+### ENABLE_BLUE_MARKET
+Allow blues of the owning corp or alliance to generate accounts on an alliance market install.
+### ENABLE_BLUE_XENFORO
+Allow blues of the owning corp or alliance to generate accounts on a XenForo install.
 ## Corp Configuration
 ### CORP_ID
 EVE corp ID of the owning corp, if `IS_CORP` is set to `True`
@@ -257,6 +299,10 @@ If `True`, require API keys from members to be account-wide, not character-restr
 Required access mask for blues' API keys to be considered valid.
 ### BLUE_API_ACCOUNT
 If `True`, require API keys from blues to be account-wide, not character-restricted.
+### REJECT_OLD_APIS
+Require each submitted API be newer than the latest submitted API. Protects against recycled or stolen API keys.
+### REJECT_OLD_APIS_MARGIN
+Allows newly submitted APIs to have their ID this value lower than the highest API ID on record and still be accepted. Default is 50, 0 is safest.
 ## HR Configuration
 ### JACK_KNIFE_URL
 Link to an install of [eve-jackknife](https://code.google.com/archive/p/eve-jackknife/)
@@ -267,47 +313,88 @@ URL to the `index.php` file of a IPBoard install's API server.
 API key for accessing an IPBoard install's API
 ### IPBOARD_APIMODULE
 Module to access while using the API
+## XenForo Configuration
+### XENFORO_ENDPOINT
+The address of the XenForo API. Should look like `https://mydomain.com/forum/api.php`
+### XENFORO_DEFAULT_GROUP
+The group ID of the group to assign to member. Default is 0.
+### XENFORO_APIKEY
+The API key generated from XenForo to allow API access.
 ## Jabber Configuration
 ### JABBER_URL
-Address to instruct members to connect their jabber clients to, in order to reach an Openfire install
+Address to instruct members to connect their jabber clients to, in order to reach an Openfire install. Usually just `mydomain.com`
 ### JABBER_PORT
-Port to instruct members to connect their jabber clients to, in order to reach an Openfire install
+Port to instruct members to connect their jabber clients to, in order to reach an Openfire install. Usually 5223.
 ### JABBER_SERVER
-Server name of an Openfire install
+Server name of an Openfire install. Usually `mydomain.com`
 ### OPENFIRE_ADDRESS
-URL of the admin web interface for an Openfire install.
+URL of the admin web interface for an Openfire install. Usually `http://mydomain.com:9090`. If HTTPS is desired, change port to 9091: `https://mydomain.com:9091`
 ### OPENFIRE_SECRET_KEY
 Secret key used to authenticate with an Openfire admin interface.
 ### BROADCAST_USER
-Openfire user account used to send broadcasts from.
+Openfire user account used to send broadcasts from. Default is `Broadcast`.
 ### BROADCAST_USER_PASSWORD
 Password to use when authenticating as the `BROADCAST_USER`
 ### BROADCAST_SERVICE_NAME
-Name of the broadcast service running on an Openfire install
+Name of the broadcast service running on an Openfire install. Usually `broadcast`
 ## Mumble Configuration
 ### MUMBLE_URL
 Address to instruct members to connect their Mumble clients to.
-### MUMBLE_SERVER_ID
-ID of the Mumble server on which to perform user/group updates in the database.
 ## Teamspeak3 Configuration
 ### TEAMSPEAK3_SERVER_IP
-IP of a Teamspeak3 server on which to manage users.
+IP of a Teamspeak3 server on which to manage users. Usually `127.0.0.1`
 ### TEAMSPEAK3_SERVER_PORT
-Port on which to connect to a Teamspeak3 server at the `TEAMSPEAK3_SERVER_IP`
+Port on which to connect to a Teamspeak3 server at the `TEAMSPEAK3_SERVER_IP`. Usually `10011`
 ### TEAMSPEAK3_SERVERQUERY_USER
-User account with which to authenticate on a Teamspeak3 server.
+User account with which to authenticate on a Teamspeak3 server. Usually `serveradmin`.
 ### TEAMSPEAK3_SERVERQUERY_PASSWORD
-Password to use when authenticating as the `TEAMSPEAK3_SERVERQUERY_USER`
+Password to use when authenticating as the `TEAMSPEAK3_SERVERQUERY_USER`. Provided during first startup or when you define a custom serverquery user.
 ### TEAMSPEAK3_VIRTUAL_SERVER
-ID of the server on which to manage users.
+ID of the server on which to manage users. Usually `1`.
 ### TEAMSPEAK3_PUBLIC_URL
-Address to instruct members to connect their Teamspeak3 clients to.
+Address to instruct members to connect their Teamspeak3 clients to. Usually `mydomain.com`
 ## Discord Configuration
-### DISCORD_SERVER_ID
+### DISCORD_GUILD_ID
 The ID of a Discord server on which to manage users.
-### DISCORD_USER_EMAIL
-The email address of the user account used to manage a Discord server.
-### DISCORD_USER_PASSWORD
-The password used to authenticate alongside the `DISCORD_USER_EMAIL`
+### DISCORD_BOT_TOKEN
+The bot token obtained from defining a bot on the [Discord developers site.](https://discordapp.com/developers/applications/me)
+### DISCORD_INVITE_CODE
+A no-limit invite code required to add users to the server. Must be generated from the Discord server itself (instant invite).
+### DISCORD_APP_ID
+The application ID obtained from defining an application on the [Discord developers site.](https://discordapp.com/developers/applications/me)
+### DISCORD_APP_SECRET
+The application secret key obtained from defining an application on the [Discord developers site.](https://discordapp.com/developers/applications/me)
+### DISCORD_CALLBACK_URL
+The callback URL used for authenticaiton flow. Should be `https://mydomain.com/discord_callback`. Must match exactly the one used when defining the application.
+### DISCORD_SYNC_NAMES
+Override usernames on the server to match the user's main character.
+## Discourse Configuration
+### DISCOURSE_URL
+The web address of the Discourse server to direct users to.
+### DISCOURSE_API_USERNAME
+Username of the account which generated the API key on Discourse.
+### DISCOURSE_API_KEY
+API key defined on Discourse.
+## IPS4 Configuration
+### IPS4_URL
+URL of the IPSuite4 install to direct users to.
+### IPS4_API_KEY
+Depreciated.
+### IPS4_DB
+The database connection to manage users on.
+## SMF Configuration
+### SMF_URL
+URL of the SMF install to direct users to.
+### SMF_DB
+The database connection to manage users on.
+## Fleet-Up Configuration
+### FLEETUP_APP_KEY
+Application key as [defined on Fleet-Up.](http://fleet-up.com/Api/MyApps)
+### FLEETUP_USER_ID
+API user ID as [defined on Fleet-Up.](http://fleet-up.com/Api/MyKeys)
+### FLEETUP_API_ID
+API ID as [defined on Fleet-Up.](http://fleet-up.com/Api/MyKeys)
+### FLEETUP_GROUP_ID
+The group ID from which to pull data. Can be [retrieved from Fleet-Up](http://fleet-up.com/Api/Endpoints#groups_mygroupmemberships)
 ## Logging Configuration
 This section is used to manage how logging messages are processed.
