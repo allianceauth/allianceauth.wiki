@@ -50,7 +50,7 @@ The settings file needs configuring. See [this lengthy guide](https://github.com
 
 Django needs to install models to the database before it can start.
 
-    python manage.py syncdb
+    python manage.py migrate
 
 AllianceAuth needs to generate corp and alliance models before it can assign users to them.
 
