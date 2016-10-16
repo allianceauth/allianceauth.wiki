@@ -1,22 +1,8 @@
 Once you’ve installed AllianceAuth, perform these steps to get yourself up and running.
 
-First you need a user account. The Django superuser account created during setup is incompatible with most functions of AllianceAuth so please don’t use it as a personal account. Go ahead and register a separate, personal account. Add an API key, and select your main character.
+First you need a superuser account. You can use this as a personal account. From the command line, `python manage.py createsuperuser` and follow the prompts.
 
-To grant your account access to all the buttons, navigate to the admin interface (http://yourdomain.com/admin) and log in as the superuser. Select `Users`, find the account you just made and select it. Now tick the box for `staff` and grant it every permission except `auth | user | blue_member`
-
-Now your personal account has the same power as the superuser. Go ahead and re-authenticate as yourself in the admin interface by logging out and logging back in.
-
-The big goal of AllianceAuth is the automation of group membership, so we’ll need some groups. In the admin interface, select `Groups`, then at the top-right select `Add Group`. Give it a name and select permissions. **Do not put any special characters in the group name, not even spaces.** A description of permissions can be found in the [readme file](https://github.com/R4stl1n/allianceauth/blob/master/README.md). Repeat for all the groups you see fit, whenever you need a new one.
-
-I’d recommend customizing the fleet fits page. Copy the template and edit:
-
-    mkdir customization/templates/registered
-
-    cp stock/templates/registered/fleetfits.html customization/templates/registered/fleetfits.html
-
-    nano customization/templates/registered/fleetfits.html
-
-Personally I usually just add a link to the fits section of our forums, but you can add ship DNA links here if you so desire.
+The big goal of AllianceAuth is the automation of group membership, so we’ll need some groups. In the admin interface, select `Groups`, then at the top-right select `Add Group`. Give it a name and select permissions. Special characters (including spaces) are removing before syncing to services, so try not to have group names which will be the same upon cleaning. A description of permissions can be found in the [readme file](https://github.com/R4stl1n/allianceauth/blob/master/README.md). Repeat for all the groups you see fit, whenever you need a new one.
 
 ### Background Processes
 
