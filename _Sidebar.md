@@ -18,6 +18,7 @@
 
 # Auth Maintenance
 
+ - [Changelog](https://github.com/R4stl1n/allianceauth/wiki/Changelog)
  - [Settings](https://github.com/R4stl1n/allianceauth/wiki/Settings)
  - [Troubleshooting](https://github.com/R4stl1n/allianceauth/wiki/Troubleshooting)
  - [CloudFlare](https://github.com/R4stl1n/allianceauth/wiki/Cloudflare-Setup)
