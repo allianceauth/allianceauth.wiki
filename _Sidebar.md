@@ -3,6 +3,7 @@
  - [Dependencies](https://github.com/R4stl1n/allianceauth/wiki/Dependencies)
  - [Ubuntu Install](https://github.com/R4stl1n/allianceauth/wiki/Ubuntu-Setup)
  - [CentOS Install](https://github.com/R4stl1n/allianceauth/wiki/CentOS--7-Core-Install)
+ - [Settings](https://github.com/R4stl1n/allianceauth/wiki/Settings)
  - [Quick Start Guide](https://github.com/R4stl1n/allianceauth/wiki/Quick-Start-Guide)
 
 # Service Installation
@@ -19,7 +20,6 @@
 # Auth Maintenance
 
  - [Changelog](https://github.com/R4stl1n/allianceauth/wiki/Changelog)
- - [Settings](https://github.com/R4stl1n/allianceauth/wiki/Settings)
  - [Troubleshooting](https://github.com/R4stl1n/allianceauth/wiki/Troubleshooting)
  - [CloudFlare](https://github.com/R4stl1n/allianceauth/wiki/Cloudflare-Setup)
 
