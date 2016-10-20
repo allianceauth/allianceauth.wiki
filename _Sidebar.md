@@ -10,6 +10,7 @@
 
  - [Alliance Market](https://github.com/R4stl1n/allianceauth/wiki/Alliance-Market-Setup)
  - [Discord](https://github.com/R4stl1n/allianceauth/wiki/Discord-Setup)
+ - [Discourse](https://github.com/R4stl1n/allianceauth/wiki/Discourse-Setup)
  - [IPBoard3](https://github.com/R4stl1n/allianceauth/wiki/IPBoard3-Setup)
  - [Mumble](https://github.com/R4stl1n/allianceauth/wiki/Mumble-Setup)
  - [Openfire](https://github.com/R4stl1n/allianceauth/wiki/Openfire-Setup)
