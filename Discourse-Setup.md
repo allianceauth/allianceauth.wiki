@@ -24,7 +24,7 @@ Logout, then back in for changes to take effect.
 Change the following:
  - `DISCOURSE_DEVELOPER_EMAILS` should be a list of admin account email addresses separated by commas
  - `DISCOUSE_HOSTNAME` should be 127.0.0.1
- - Everything with `SMTP` depends on your mail settings. Account created through auth do not require email validation, so to ignore everything email (NOT RECOMMENDED), just change the SMTP address to something random so it'll install. Note that not setting up email means any password resets emails won't be sent, and auth cannot reset these.
+ - Everything with `SMTP` depends on your mail settings. Account created through auth do not require email validation, so to ignore everything email (NOT RECOMMENDED), just change the SMTP address to something random so it'll install. Note that not setting up email means any password resets emails won't be sent, and auth cannot reset these. [There are plenty of free email services online recommended by Discourse.](https://github.com/discourse/discourse/blob/master/docs/INSTALL-email.md#recommended-email-providers-for-discourse)
 
 To install behind apache, look for this secion:
 
