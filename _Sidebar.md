@@ -4,6 +4,7 @@
  - [Ubuntu Install](https://github.com/R4stl1n/allianceauth/wiki/Ubuntu-Setup)
  - [CentOS Install](https://github.com/R4stl1n/allianceauth/wiki/CentOS--7-Core-Install)
  - [Settings](https://github.com/R4stl1n/allianceauth/wiki/Settings)
+ - [Apache Setup](https://github.com/R4stl1n/allianceauth/wiki/Apache-Setup)
  - [Quick Start Guide](https://github.com/R4stl1n/allianceauth/wiki/Quick-Start-Guide)
 
 # Service Installation
