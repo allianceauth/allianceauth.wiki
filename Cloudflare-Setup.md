@@ -26,6 +26,8 @@ Now we need to configure the https redirect to force all traffic to https. Along
 
 ![infographic](http://i.stack.imgur.com/VUBvo.jpg)
 
+## Update Auth URLs
+
 Edit settings.py and change the following values:
  - [FORUM_URL](https://github.com/R4stl1n/allianceauth/wiki/Settings#forum_url) = `os.environ.get('AA_FORUM_URL', "http://forums.mydomain.com")` if forums are on a subdomain
  - [IPBOARD_ENDPOINT](https://github.com/R4stl1n/allianceauth/wiki/Settings#ipboard_endpoint) = `os.environ.get('AA_IPBOARD_ENDPOINT', 'http://forums.mydomain.com/ipboard/interface/board/index.php')` if forums are on a subdomain
