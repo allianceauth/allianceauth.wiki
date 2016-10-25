@@ -1,5 +1,7 @@
 CloudFlare offers free SSL and DDOS mitigation services. Why not take advantage of it?
 
+## Setup Protection
+
 You’ll need to register an account on [CloudFlare’s site.](https://www.cloudflare.com/)
 
 Along the top bar, select `Add Site`
@@ -17,6 +19,8 @@ If you want forums or kb on a subdomain, and want these to be protected by Cloud
     CNAME     subdomain         yourdomain.com       Automatic TTL
 
 CloudFlare blocks ports outside 80 and 443 on hosts it protects. This means, if the cloud is orange, only web traffic will get through. We need to reconfigure AllianceAuth to provide services under a subdomain. Configure these subdomains as above, but ensure the cloud is not orange (arrow should go around a grey cloud).
+
+## Redirect to HTTPS
 
 Now we need to configure the https redirect to force all traffic to https. Along the top bar of CloudFlare, select `Page Rules`. Add a new rule, Pattern is yourdomain.com, toggle the `Always use https` to ON, and save. It’ll take a few minutes to propagate. 
 
