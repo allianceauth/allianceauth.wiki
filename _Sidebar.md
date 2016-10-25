@@ -17,6 +17,7 @@
  - [Openfire](https://github.com/R4stl1n/allianceauth/wiki/Openfire-Setup)
  - [Phpbb3](https://github.com/R4stl1n/allianceauth/wiki/Phpbb3-Setup)
  - [SMF](https://github.com/R4stl1n/allianceauth/wiki/SMF-2-Setup)
+ - [Teamspeak3](https://github.com/R4stl1n/allianceauth/wiki/Teamspeak3-Setup)
  - [XenForo](https://github.com/R4stl1n/allianceauth/wiki/XenForo-Setup)
 
 # Auth Maintenance
