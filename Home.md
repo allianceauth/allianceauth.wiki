@@ -20,6 +20,8 @@ Read the [list of common problems.](https://github.com/R4stl1n/allianceauth/wiki
 
 As AllianceAuth is developed, new features are added while old bugs are repaired. It’s good practice to keep your instance of AllianceAuth up to date.
 
+Some updates require specific instructions. Refer to their entry in the [changelog](https://github.com/R4stl1n/allianceauth/wiki/Changelog)
+
 In general, the update process has 4 steps:
  - download the latest code
  - generate new models in the database
@@ -42,10 +44,6 @@ For a manual upgrade, execute the commands in this order:
 
     sudo pip install -r requirements.txt
 
-    python manage.py syncdb
-
-    python manage.py evolve --hint --execute
+    python manage.py migrate
 
     python manage.py collectstatic
-
-Some changes require specific instructions. Refer to their entry in the [changelog](https://github.com/R4stl1n/allianceauth/wiki/Changelog)
