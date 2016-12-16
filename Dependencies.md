@@ -37,7 +37,7 @@ Tested on Ubuntu 12, 14, 15, and 16. Package names and repositories may vary.
     mariadb-server mariadb-devel mariadb
 
 ### Utilities
-    screen gcc unzip git rabbitmq-server curl nano
+    screen gcc unzip git redis curl nano
 
 ## Apache - for displaying web content
     httpd mod_wsgi
