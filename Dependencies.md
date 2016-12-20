@@ -11,7 +11,7 @@ Tested on Ubuntu 12, 14, 15, and 16. Package names and repositories may vary.
     mysql-server mysql-client libmysqlclient-dev
 
 ### Utilities
-    screen unzip git redis curl libssl-dev libbz2-dev libffi-dev
+    screen unzip git redis-server curl libssl-dev libbz2-dev libffi-dev
 
 ## Apache - for displaying web content
     apache2 libapache2-mod-php5 libapache2-mod-wsgi
