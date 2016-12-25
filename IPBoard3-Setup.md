@@ -26,9 +26,7 @@ and again run that `chown` command.
 
 Log into the AdminCP for IPBoard and find your way to the `System` tab. On the left navigation bar, under `Tools and Settings`, select `API Users`.
 
-At the top-right of the page, enable the api by pressing on the red box. Now create a new api user. Put something descriptive for title such as ‘AllianceAuth’, then on the bottom panel click the `AllianceAuth` tab and tick all the boxes. Press `Create New API User` to save it.
-
-Enable the API by toggling the `XML-RPC Status` from `disabled` to `enabled` and save.
+Enable the API by toggling the `XML-RPC Status` from `disabled` to `enabled` (red box, top right of the page) and save. Now create a new api user. Put something descriptive for title such as ‘AllianceAuth’, then on the bottom panel click the `AllianceAuth` tab and tick all the boxes. Press `Create New API User` to save it.
 
 Copy the API key. Now edit your settings.py as follows:
 
