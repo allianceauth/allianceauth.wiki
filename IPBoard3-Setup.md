@@ -28,6 +28,8 @@ Log into the AdminCP for IPBoard and find your way to the `System` tab. On the l
 
 At the top-right of the page, enable the api by pressing on the red box. Now create a new api user. Put something descriptive for title such as ‘AllianceAuth’, then on the bottom panel click the `AllianceAuth` tab and tick all the boxes. Press `Create New API User` to save it.
 
+Enable the API by toggling the `XML-RPC Status` from `disabled` to `enabled` and save.
+
 Copy the API key. Now edit your settings.py as follows:
 
  - [IPBOARD_APIKEY](https://github.com/R4stl1n/allianceauth/wiki/Settings#ipboard_apikey) is the key you just copied
@@ -35,7 +37,7 @@ Copy the API key. Now edit your settings.py as follows:
 
 Now enable IPBoard for Auth and/or Blue by editing the [booleans](https://github.com/R4stl1n/allianceauth/wiki/Settings#alliance-service-setup).
 
-Save and exit.
+Save and exit. Restart apache or gunicorn.
 
 Test it by creating a user through AllianceAuth. Just note right now there’s no real error handling, so if account creation fails it’ll still return a username/password combo.
 
