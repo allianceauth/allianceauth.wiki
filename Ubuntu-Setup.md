@@ -44,6 +44,7 @@ Enter the folder by issuing `cd allianceauth`
 
 Python package dependencies can be installed from the requirements file:
 
+    sudo pip install requests>=2.9.1
     sudo pip install -r requirements.txt
 
 The settings file needs configuring. See [this lengthy guide](https://github.com/R4stl1n/allianceauth/wiki/Settings) for specifics.
