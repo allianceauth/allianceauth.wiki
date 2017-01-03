@@ -1,3 +1,6 @@
+## From now on all changelogs will be included as release notes.
+https://github.com/R4stl1n/allianceauth/releases
+
 ##547
 Oct 16
 
