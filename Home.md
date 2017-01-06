@@ -4,4 +4,4 @@ EVE alliance service auth to help large scale alliances manage services. Built f
 
 # Documentation
 
-[Hosted on ReadTheDocs](https://allianceauth.rtfd.io)
+[Hosted on ReadTheDocs](http://allianceauth.rtfd.io)
