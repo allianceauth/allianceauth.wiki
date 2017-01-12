@@ -67,11 +67,4 @@ Here are some config options of note:
 
 ### [Cron Jobs](https://github.com/exodus4d/pathfinder/wiki/Cronjob)
 
-### Auth Setup
-in your `settings.py` file
-set the `PATHFINDER_URL`
-set the `pathfinder` Database info
-enable the service for members and or blues
-
-
 This is a brief setup of the pathfinder integration it may not include everything!
